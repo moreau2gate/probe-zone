@@ -1,2 +1,5 @@
 # probe-zone
-Lightweight Terraform utilities and helpers (probe-zone)
+
+Lightweight `Terraform` utilities maintained by @moreau2gate.
+
+- Focus: Writing clear specifications, small functions, and honest benchmarks.
